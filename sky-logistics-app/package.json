@@ -1,0 +1,9 @@
+{
+  "name": "sky-logistics-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone autonomous logistics mesh prototype",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}
