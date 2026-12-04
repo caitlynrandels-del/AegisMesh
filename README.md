@@ -1,5 +1,8 @@
 # Sky Logistics App
 
+**Live app:** <https://caitlynrandels-del.github.io/AegisMesh/sky-logistics-app/>
+
+
 A lightweight, browser-based prototype for an autonomous cognitive logistics mesh. The app visualizes a self-regulating logistics network with salience scoring, homeostatic feedback, reroute events, and adaptive decision traces.
 
 ## Overview
@@ -16,14 +19,14 @@ This project is a standalone simulation that models a logistics environment as a
 
 ## Project structure
 
-- [index.html](index.html) — app layout and UI panels
-- [styles.css](styles.css) — visual styling for the interface
-- [app.js](app.js) — simulation logic, animation, and event handling
-- [package.json](package.json) — minimal script entry for local serving
+- [index.html](sky-logistics-app/index.html) — app layout and UI panels
+- [styles.css](sky-logistics-app/styles.css) — visual styling for the interface
+- [app.js](sky-logistics-app/app.js) — simulation logic, animation, and event handling
+- [package.json](sky-logistics-app/package.json) — minimal script entry for local serving
 
 ## Run locally
 
-You can open [index.html](index.html) directly in a browser, or serve the folder with a simple static server.
+You can open [index.html](sky-logistics-app/index.html) directly in a browser, or serve the folder with a simple static server.
 
 ### Using Python
 
